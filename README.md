@@ -1,5 +1,14 @@
 # voe-whatsapp-extension
 
+## Versão 1.5.0 — Lead Score em velocímetro
+
+- No detalhe da oportunidade, o Lead Score aparece como um velocímetro
+  (meia-lua de 0 a 100, na cor da faixa) com a **Temperatura** ao lado
+  (Frio, Morno, Aquecendo, Quente, Muito quente) — o mesmo desenho da VOE
+  na web e no app. Só aparece quando o workspace tem Lead Scoring ligado.
+
+Não precisa de nada novo na API.
+
 ## Versão 1.4.0 — Trilha de WhatsApp
 
 - Nova Atividade → WhatsApp → **Trilha de WhatsApp**, igual ao dashboard:

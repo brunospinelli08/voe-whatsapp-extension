@@ -2414,6 +2414,70 @@ button.danger:hover:not(:disabled) {
   opacity: 0.9;
 }
 
+/* Velocímetro (mesmo desenho do LeadScoreGauge da VOE) */
+.lead-score-gauge-row {
+  padding: 8px 0;
+}
+
+.lead-score-gauge {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.lead-score-gauge-temp {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.lead-score-gauge-caption {
+  font-size: 11px;
+  color: hsl(var(--text-secondary));
+}
+
+.lead-score-gauge-band {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lead-score-gauge-meter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.lead-score-gauge-meter .lead-score-gauge-caption {
+  font-size: 10.5px;
+  margin-bottom: 2px;
+}
+
+.lead-score-gauge-track {
+  stroke: hsl(var(--border));
+}
+
+.lead-score-gauge-number {
+  fill: hsl(var(--text-primary));
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.lead-score-gauge-ends {
+  display: flex;
+  justify-content: space-between;
+  width: 104px;
+  margin-top: -2px;
+  font-size: 9.6px;
+  color: hsl(var(--text-secondary));
+  font-variant-numeric: tabular-nums;
+}
+
 /* ── Tipo de contato + tags ── */
 .contact-tags-row {
   display: flex;

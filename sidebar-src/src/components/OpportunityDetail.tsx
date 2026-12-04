@@ -18,7 +18,7 @@ import { useOriginOptions } from '../hooks/useOriginOptions'
 import { useCampaignOptions } from '../hooks/useCampaignOptions'
 import { useCustomFields } from '../hooks/useCustomFields'
 import { useSegmentFields } from '../hooks/useSegmentFields'
-import { LeadScoreBadge } from './LeadScoreBadge'
+import { LeadScoreGauge } from './LeadScoreGauge'
 import { StatusStagePicker } from './StatusStagePicker'
 import { StaticFieldRow, StarFieldRow, CurrencyFieldRow, SelectFieldRow, TextFieldRow, BooleanFieldRow } from './OpportunityFieldRow'
 import { NotesForm } from './NotesForm'
@@ -117,11 +117,8 @@ export function OpportunityDetail({ opportunity, workspaceId, activeContact, onC
 
       <div className="opp-field-list">
         {leadScoringActive && typeof detail.lead_score === 'number' && (
-          <div className="opp-field-row">
-            <span className="opp-field-label">Lead Score</span>
-            <div className="opp-field-value">
-              <LeadScoreBadge score={detail.lead_score} bands={scoreBands} />
-            </div>
+          <div className="opp-field-row lead-score-gauge-row">
+            <LeadScoreGauge score={detail.lead_score} bands={scoreBands} />
           </div>
         )}
 

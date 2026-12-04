@@ -10,7 +10,7 @@ interface Props {
   bands: ScoreBand[]
 }
 
-function getBandForScore(bands: ScoreBand[], score: number): ScoreBand | null {
+export function getBandForScore(bands: ScoreBand[], score: number): ScoreBand | null {
   return bands.find(b => score >= b.min && score <= b.max) ?? null
 }
 
